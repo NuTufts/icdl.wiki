@@ -1,1 +1,11 @@
-Welcome to the icdl wiki!
+# Welcome to the icdl wiki!
+
+# Tutorials
+
+## The basics
+
+* Checking out and building the repository on a lab machine (e.g. trex, meitner, mayer, goeppert). [video](https://tufts.zoom.us/rec/share/u5dqe5pr-KyIOxBPVD3B4en_2XS5FsudKeQPx3A87o_UZnlZWQu_-agGhR19r2wq.NOKzDzuVYv_QOmfL?startTime=1665471191000)
+* Opening a (simulated) data file and displaying a wireplane image. [video](https://tufts.zoom.us/rec/share/u5dqe5pr-KyIOxBPVD3B4en_2XS5FsudKeQPx3A87o_UZnlZWQu_-agGhR19r2wq.NOKzDzuVYv_QOmfL?startTime=1665480264000)
+
+## Analysis scripts
+
