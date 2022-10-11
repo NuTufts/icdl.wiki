@@ -12,6 +12,7 @@
 * Opening a (simulated) data file and displaying a wireplane image.
     *  Notebook: `tutorials/tutorial_plot_true_track_and_shower_trajectories.ipynb`
     *  video (to be added)
+    *  Also provides an explanation of the timing in the detector
 
 ## Analysis scripts
 
