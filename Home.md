@@ -15,5 +15,13 @@
     *  video (to be added)
     *  Also provides an explanation of the timing in the detector
 
+## Making Training Data
+
+* Creating 3D point proposals and voxel data from wire plane images, with labels from simulation files
+    * Notebook: `tutorials/tutorial_make_truthlabeled_spacepoints.ipynb`
+    * Covers the use of `larflow::prep::PrepFlowMatchData`, `larflow::keypoints::PrepKeypoints`, `larflow::voxel::Voxelizer`
+    * Provides examples for visualizing the output
+    * For scripts for running over the datasets on the cluster, `larflow/larmatchnet/larmatch/prep`.
+
 ## Analysis scripts
 
