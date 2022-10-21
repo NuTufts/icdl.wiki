@@ -21,6 +21,7 @@
     * Notebook: `tutorials/tutorial_make_truthlabeled_spacepoints.ipynb`
     * Covers the use of `larflow::prep::PrepFlowMatchData`, `larflow::keypoints::PrepKeypoints`, `larflow::voxel::Voxelizer`
     * Provides examples for visualizing the output
+    * Provides examples of reading and writing spacepoint and voxeldata using `larcv::IOManager`
     * For scripts for running over the datasets on the cluster, `larflow/larmatchnet/larmatch/prep`.
 
 ## Analysis scripts
